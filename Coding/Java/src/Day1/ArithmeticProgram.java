@@ -13,5 +13,6 @@ public class ArithmeticProgram {
         c=a+b;
         System.out.println("The sum is:"+c);
 
+
     }
 }
